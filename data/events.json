@@ -7,10 +7,10 @@
     "allDay": false,
     "location": "",
     "calendarKey": "partenaires",
-    "description": "Structure : Le RIF RIF –Réseau des musiques actuelles en Île-de-France, en partenariat avec Réseau Salariat, organise une journée autour de la sécuritésociale de la culture, un moment pour penser ensemble unealternative enthousiasmante pour le secteur culturel. Elle aura lieu le jeudi 3 décembre 2026 à FGO Barbaraà Paris. Lors de cette journée, Hélène Vitorge et Julien Levy, les deux intervenant·esde Réseau Salariat, présenteront les principes et le fonctionnement de cettesécurité sociale de la culture. Les participant·es pourront débattre despropositions présentées et se projeter ensemble à devenir les acteur·ices de lamise en œuvre de cette nouvelle perspective politique pour notre milieuprofessionnel.",
-    "registrationUrl": "https://framaforms.org/journee-autour-de-la-securite-sociale-de-la-culture-1791290923Le",
-    "infoUrl": null,
-    "structure": null
+    "description": "Le RIF –Réseau des musiques actuelles en Île-de-France, en partenariat avec Réseau Salariat, organise une journée autour de la sécuritésociale de la culture, un moment pour penser ensemble unealternative enthousiasmante pour le secteur culturel. Elle aura lieu le jeudi 3 décembre 2026 à FGO Barbaraà Paris. Lors de cette journée, Hélène Vitorge et Julien Levy, les deux intervenant·esde Réseau Salariat, présenteront les principes et le fonctionnement de cettesécurité sociale de la culture. Les participant·es pourront débattre despropositions présentées et se projeter ensemble à devenir les acteur·ices de lamise en œuvre de cette nouvelle perspective politique pour notre milieuprofessionnel.",
+    "registrationUrl": null,
+    "infoUrl": "https://framaforms.org/journee-autour-de-la-securite-sociale-de-la-culture-1791290923",
+    "structure": "Le RIF"
   },
   {
     "id": "2bhshu4dva05cbfjaibaihe7lh@google.com-2026-12-07T10:00:00+01:00",
@@ -89,6 +89,19 @@
     "registrationUrl": "https://ferue.frama.space/apps/forms/s/paiA4tWn4BRs4YpeN26PnXny",
     "infoUrl": null,
     "structure": "La FéRue"
+  },
+  {
+    "id": "2612gr14m899l67j00o58egqer@google.com-2026-12-18",
+    "title": "Dépôt FDVA 1",
+    "start": "2026-12-18",
+    "end": "2026-12-19",
+    "allDay": true,
+    "location": "",
+    "calendarKey": "subventions",
+    "description": "",
+    "registrationUrl": null,
+    "infoUrl": null,
+    "structure": null
   },
   {
     "id": "5uf417eginn0piispfjjdpmjtp@google.com-2027-01-04T11:00:00+00:00",
