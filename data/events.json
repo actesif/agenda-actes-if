@@ -195,6 +195,32 @@
     "structure": null
   },
   {
+    "id": "0ssvrr77dtm1p4c6ma69nglcp1@google.com-2027-03-11T11:00:00+00:00",
+    "title": "FDVA 2 date limite",
+    "start": "2027-03-11T11:00:00+00:00",
+    "end": "2027-03-11T12:00:00+00:00",
+    "allDay": false,
+    "location": "",
+    "calendarKey": "subventions",
+    "description": "",
+    "registrationUrl": null,
+    "infoUrl": null,
+    "structure": null
+  },
+  {
+    "id": "51ub11l0p64805dkg3rufbrrub@google.com-2027-03-24",
+    "title": "POP MIND - Rencontres cultures et solidarité",
+    "start": "2027-03-24",
+    "end": "2027-03-27",
+    "allDay": true,
+    "location": "Le Point Fort d'Aubervilliers, 174 Av. Jean Jaurès, 93300 Aubervilliers, France",
+    "calendarKey": "partenaires",
+    "description": "Suite au dernier CA, nous avons sollicité (merci Alban !) l'associationVilles des Musiques du Monde qui a accepté de nous accueillir à Aubervilliers au Point Fort ! Nous en sommes ravi.e.s ! La démarche de l'association comme leur accueil dans le lieu d'une programmation culturelle et citoyenne résonnent particulièrement avec les dynamiques portées dans Popmind et par l'Ufisc. Nous sommes en train de construire avec Kamel Dafri, le directeur et son équipe la configuration d'accueil de nos rencontres et les collaborations / convergences avec l'association, le territoire, les réseaux culture et ESS à mobiliser. Évidemment, nous y travaillerons avec les réseaux de l'Ufisc idf et plus largement avec toutes vos organisations, en particulier au sein du CA et du copil Popmind. Nous allons présenter le projet demain à la MCAC et l'avons soumis comme proposition pour L'étincelle, festival solidaire co-initié par le Sma.",
+    "registrationUrl": null,
+    "infoUrl": null,
+    "structure": "UFISC"
+  },
+  {
     "id": "2s1c71okn8suamvfpvlcv9b04q@google.com-2027-04-01T10:00:00+02:00",
     "title": "réunion CA Actes If",
     "start": "2027-04-01T10:00:00+02:00",
