@@ -258,5 +258,18 @@
     "registrationUrl": null,
     "infoUrl": null,
     "structure": null
+  },
+  {
+    "id": "6lguc5gkc34g8j965opqt6g1kp@google.com-2027-10-12",
+    "title": "Séminaire adhérent CRESS IDF",
+    "start": "2027-10-12",
+    "end": "2027-10-13",
+    "allDay": true,
+    "location": "",
+    "calendarKey": "partenaires",
+    "description": "",
+    "registrationUrl": null,
+    "infoUrl": null,
+    "structure": "CRESS IDF"
   }
 ]
