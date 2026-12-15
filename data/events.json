@@ -78,6 +78,19 @@
     "structure": null
   },
   {
+    "id": "0f5uag9ug9699hk8ret3ulcr6j@google.com-2027-01-08T18:00:00+01:00",
+    "title": "Webinaire - La philanthropie et la démocratie",
+    "start": "2027-01-08T18:00:00+01:00",
+    "end": "2027-01-08T20:00:00+01:00",
+    "allDay": false,
+    "location": "",
+    "calendarKey": "partenaires",
+    "description": "https://framaforms.org/associations-recul-de-la-democratie-et-philanthropies-seminaire-080127-1796309037",
+    "registrationUrl": null,
+    "infoUrl": null,
+    "structure": "collectif des associations citoyennes"
+  },
+  {
     "id": "0lu09f0dr0oardbhter6hj9r34@google.com-2027-01-12",
     "title": "Sur Un PLateau au Regard du Cygne",
     "start": "2027-01-12",
@@ -141,6 +154,19 @@
     "registrationUrl": null,
     "infoUrl": null,
     "structure": null
+  },
+  {
+    "id": "3kr8ts0tong68qqt3klorud9le@google.com-2027-03-16",
+    "title": "Rencontres nationales FNGEC",
+    "start": "2027-03-16",
+    "end": "2027-03-18",
+    "allDay": true,
+    "location": "",
+    "calendarKey": "partenaires",
+    "description": "des Groupements d’Employeurs Culture Les mardi 16 et mercredi 17 mars 2027 📍Halle des douves – Bordeaux La Fédération Nationale des Groupements d'Employeurs Culture (FNGEC) a le plaisir de vous inviter à sa prochaine Rencontre Nationale. Au programme : Conférences, tables rondes Ateliers et temps d'échanges entre pairs Soirée spéciale le 16 mars : Célébration des 20 ans du groupement d'employeurs AGEC&CO. Programme complet et ouverture des réservations prochainement. 👉 Etre informé.e en avant première du programme et de l’ouverture des inscriptions",
+    "registrationUrl": null,
+    "infoUrl": null,
+    "structure": "FNGEC 3ème Rencontre Nationale"
   },
   {
     "id": "51ub11l0p64805dkg3rufbrrub@google.com-2027-03-25",
